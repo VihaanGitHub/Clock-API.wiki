@@ -27,6 +27,7 @@ In your code to get the time in 00:00:00 format, such as:
 ```JS
  document.getElementById("showtime").innerText = "The Time is " + now.toLocaleTimeString();
 ```
+Tip: Put this inside the setInterval() 👆
 And the **const hour** can be used like this example:
 ```JS
         if (hour >= 12) {
