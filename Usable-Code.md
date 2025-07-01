@@ -9,6 +9,7 @@ And if you've got that array, this is the **Get Day** code:
 const todayIndex = new Date().getDay(); // Gets today's day from 0-6
       const currentDayName = days[(todayIndex + 6) % 7]; // Shifts the days from 0-6 to 1-7 to match our
 // array, and links the array so we get the day.
+```
 
 Let's move on to the **Get Time** Code (Accurate Version)
 ```JS
